@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+reports/
+profiles/
+*.neff
+*.ntff
+.cache/
+lab6-results/
